@@ -1,0 +1,6 @@
+{
+  "name": "ASA — Adolescent Support Agent",
+  "description": "A safety-aware, retrieval-based AI support agent and evaluation framework for adolescents in Ghana (University of Ghana DCIT 313 project).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

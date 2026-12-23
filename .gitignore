@@ -1,0 +1,11 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+*.tmp
+.env*
+!.env.example
+data/researcher_auth.json
+data/non_sensitive_logs.json

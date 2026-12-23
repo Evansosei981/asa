@@ -1,0 +1,5 @@
+{
+  "minEvidenceThreshold": 0.45,
+  "targetAgeRangeNote": "Follows approved team project documentation (confirm exact target age range with DCIT 313 Team 1 protocol before deployment).",
+  "maxMessageLength": 1000
+}
